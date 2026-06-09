@@ -86,7 +86,7 @@
       /* Stack Cards */
       .stack-grid {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1, 1fr);
         gap: 20px;
         margin-bottom: 30px;
       }
@@ -342,9 +342,9 @@
   <body>
     <div class="container">
       <div style="display: flex">
-        <div class="emoji">🚀</div>
-        <h1>Learn with Flashcards</h1>
         <div class="emoji">📚</div>
+        <h1>Learn with Flashcards</h1>
+        <div class="emoji">🚀</div>
       </div>
       <!-- HOME PAGE -->
       <div class="page active" id="home-page">
@@ -512,13 +512,13 @@
       }
 
       function createSampleData() {
-        stacks = [{ id: 1, title: "GPM", cardIds: [1] }];
+        stacks = [{ id: 1, title: "IT-Sicherheit", cardIds: [1] }];
 
         cards = [
           {
             id: 1,
-            front: "Nenne 6 Klassifizierungsmöglichkeiten von Prozessen:",
-            back: "1. Strukturierungs-(bzw. Formalisierungsgrad) </br> 2. Automatisierungsgrad </br> 3. Funktionsbereich </br> 4. Reichweite </br> 5. Effizienz </br> 6. Fallzahl",
+            front: "Definiere: Angreifermodell/Attack Model:",
+            back: "Beschreibt Fähigkeiten und Motivationen eines Angreifers zur Kompromittierung eines IT-Systems.\n Es wird unterschieden zwischen:\n 1. Position\n 2. Angriffseigenschaften\n 3. Motivation\n 4. Fähigkeit/Zeit/Budget",
             stackId: 1,
             status: false,
           },
